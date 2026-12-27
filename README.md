@@ -1,7 +1,9 @@
----
-# FriendlyStay — Conversational Hotel Booking
+﻿# FriendlyStay — Conversational Hotel Booking
 
-FriendlyStay is a single-page web application that turns hotel booking into a friendly, conversational experience. Powered by **Mira**, an empathetic  guide, the app uses principles from **CASA (Computers as Social Actors)** to create warm, human-like interactions.
+FriendlyStay is a single-page web application that turns hotel booking into a friendly, conversational experience. Powered by **Mira**, an empathetic guide, the app uses principles from **CASA (Computers as Social Actors)** to create warm, human-like interactions.
+
+**Live Demo:** [booking-chatbot-nine.vercel.app](https://booking-chatbot-nine.vercel.app)
+
 ---
 
 ## 🌟 Features
@@ -82,3 +84,12 @@ FriendlyStay is a single-page web application that turns hotel booking into a fr
 - Mobile app
 
 ---
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/muhammadhozaif/Booking-chatbot.git
+   cd Booking-chatbot
+   ```
+2. Open `index.html` directly in your browser (no build step or backend required).
