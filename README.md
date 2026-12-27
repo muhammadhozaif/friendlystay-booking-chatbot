@@ -89,7 +89,7 @@ FriendlyStay is a single-page web application that turns hotel booking into a fr
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/muhammadhozaif/Booking-chatbot.git
-   cd Booking-chatbot
+   git clone https://github.com/muhammadhozaif/friendlystay-booking-chatbot.git
+   cd friendlystay-booking-chatbot
    ```
 2. Open `index.html` directly in your browser (no build step or backend required).
